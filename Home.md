@@ -27,15 +27,15 @@ What variables/ constants will you need?
         var playerXspeed = 5;
         var playerYspeed = 5;
         
-        var leftKeyPressed = false;
-        var rightKeyPressed = false;
-        var upKeyPressed = false;
-        var downKeyPressed = false;
-        
-        const LEFT_KEY = 37;
-        const RIGHT_KEY = 39;
-        const UP_KEY = 38;
-        const DOWN_KEY = 40;
+        var WKeyPressed = false;
+        var AKeyPressed = false;
+        var SKeyPressed = false;
+        var DKeyPressed = false;
+
+        const W_KEY = 87;
+        const A_KEY = 65;
+        const S_KEY = 83;
+        const D_KEY = 68;
         
         // enemy vars
         var enemyXpos = 10;
