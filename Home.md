@@ -1,5 +1,5 @@
 How do you win? 
-
+by getting your score higher than last time.
  
 
 How do you lose? 
@@ -17,7 +17,8 @@ What sprites are involved?
  
 
 How does each sprite behave?  
-
+if the player touches the falling enemies, the game will end,
+if the lazer touched the falling enemies the enemy will get destroyed
  
 
 What variables/ constants will you need?  
