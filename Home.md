@@ -8,7 +8,7 @@ How do you lose?
  
 
 How do you play the game/ controls? 
-w,a,s.d keys
+W.A.S.D. Keys
 
  
 
